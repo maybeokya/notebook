@@ -2,4 +2,4 @@ module github.com/maybeokya/notebook
 
 go 1.20
 
-require github.com/adityatelange/hugo-PaperMod v0.0.0-20261213080925-7f5e10ed0b60 // indirect
+require github.com/adityatelange/hugo-PaperMod v0.0.0-20261213172139-e7295f36c2a2 // indirect
